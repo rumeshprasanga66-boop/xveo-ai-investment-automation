@@ -2,7 +2,7 @@
 
 Experiments in applying AI models and automation to investment and business strategy. This repository contains the HTML source for the XVEO AI site.
 
-**Live site:** https://rumeshprasanga66-boop.github.io/xveo-ai/
+Status: source repository (no live demo currently published).
 
 ## Topics
 - AI-assisted investment research
